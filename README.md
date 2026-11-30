@@ -21,9 +21,7 @@ COI sequences of species also occurring outside the taxonomic area are also incl
 
 
 
-
-
-<img src="https://github.com/leondap/images/blob/main/cover_2_1_pages-to-jpg-0001.jpg?raw=true" width="180" img align="left">
+<img src="https://github.com/leondap/images/blob/main/cover_2_2.jpg?raw=true" width="180" img align="left">
 The version 2.2 of the Atlas of mitochondrial genetic diversity for Western Palearctic butterflies that can be freely downloaded from this link:
 <br>
 https://drive.google.com/file/d/1zCPYmAAeUhvu2w2-CEgZIyfaqd04uSo8/view?usp=sharing
