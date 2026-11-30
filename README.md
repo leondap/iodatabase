@@ -10,7 +10,7 @@ The IOdatabase is intended as a project integrating several datasets teof butter
 Metadata are also available: coordinates in WGS84 (degrees) and Lambert projections (meters), BOLD and Genbank codes, Continental areas and country obtained by an autmatic attribution using the rworldextra R package. Using these data we also calculated some basic indexes of genetic diversity (number of haplotypes observed and predicted based on rarefaction curves, GST, DST, haplotype diversity and nucleotide diversity). 
 
 
-![](https://github.com/leondap/images/blob/main/maps_2_1.jpg?raw=true)
+![](https://github.com/leondap/images/blob/main/Study_area_2_2.jpg?raw=true)
 
 <br>
 The study area with the representation of the “taxonomic area” (blue perimeter) from where a complete species checklist has been assessed and updated. The latest version of the checklist can be downloaded from this link
