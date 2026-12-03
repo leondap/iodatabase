@@ -6,6 +6,6 @@ makefasta<-function(data){
 	fasta_text <- paste(fasta_obj, collapse = "\n")
 	temp_file <- tempfile()
 	writeLines(fasta_text, temp_file)
-	fasta_obj <- read.FASTA(temp_file)
+	fasta_obj <- ape::read.FASTA(temp_file)
 	return(fasta_obj)
 }
