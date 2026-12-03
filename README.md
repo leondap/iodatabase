@@ -58,6 +58,7 @@ library(rworldxtra)
 map<-getMap(resolution = "high")
 
 library(iodatabase)
+library(ape)
 
 #Extract the data
 mydata<-get.IOdbseqs(subfamilies=c("Satyrinae"),species=c("Pieris_napi","Pieris_rapae","Charles_Darwin"),xlim=c(10,15))
